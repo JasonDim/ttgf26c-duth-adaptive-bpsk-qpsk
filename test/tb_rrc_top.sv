@@ -2,6 +2,11 @@
 
 module tb_rrc_top;
 
+    initial begin
+    $dumpfile("rrc_top.vcd");
+    $dumpvars(0, tb_rrc_top);
+end
+
     logic clk = 0;
     logic rst_n = 0;
 

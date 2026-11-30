@@ -100,8 +100,11 @@ This avoids general-purpose multipliers.
 
 ### Symbol Buffer and RRC Scheduler
 
-A one-symbol buffer connects the registered BPSK/QPSK
-mapper to the RRC stream scheduler.
+A two-entry symbol buffer connects the registered BPSK/QPSK
+mapper to the RRC stream scheduler. The input-ready signal
+also accounts for a symbol already in flight through the mapper,
+providing backpressure to prevent overflow when the source
+respects the ready signal.
 
 The scheduler accepts a new symbol every eight
 clock cycles during continuous operation.

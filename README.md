@@ -4,6 +4,25 @@
 [![Tests](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/test.yaml)
 [![Documentation](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/docs.yaml/badge.svg?branch=main)](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/docs.yaml)
 
+> ## Original student project: GF180MCU adaptation
+> This project was originally designed and developed by **Fani Tsompani** as part of the Integrated Circuit Design
+> course at Democritus University of Thrace, Greece.
+>
+> The original design and intellectual contributions belong to the credited student authors.
+>
+> This repository contains the GF180MCU / TTGF26c adaptation, physical implementation and verification of their
+> original design, coordinated by Iason Dimopoulos at the DUTh-FET Lab.
+>
+> The original student RTL has been preserved without functional modifications.
+>
+> **Original repository: [fanitsob/adaptive-bpsk-qpsk-tinytapeout](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout)** (the students' original academic work). This repository is a
+> maintained GF180 adaptation, not a replacement for it. See [AUTHORS.md](AUTHORS.md) for full attribution.
+>
+> GF180 operating frequency: **20 MHz** (1x1 tile) · Verification summary: [verification/](verification/README.md)
+
+> **Specification note:** Operating frequency 20 MHz (reduced from the original 50 MHz so that timing closes at all GF180 corners); maximum input rate 2.5 Msym/s, unchanged in clock cycles.
+
+
 **A digital adaptive modulation ASIC designed for Tiny Tapeout using SystemVerilog and the GlobalFoundries GF180MCU technology (`gf180mcuD`, shuttle TTGF26c).**
 
 **[Explore the physical ASIC layout in the interactive 3D GDS Viewer](https://fanitsob.github.io/adaptive-bpsk-qpsk-tinytapeout/)**

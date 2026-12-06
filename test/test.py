@@ -11,7 +11,7 @@ async def test_adaptive_modem(dut):
     dut.uio_in.value = 0
     dut.rst_n.value = 0
 
-    cocotb.start_soon(Clock(dut.clk, 20, units="ns").start())
+    cocotb.start_soon(Clock(dut.clk, 20, unit="ns").start())
 
     await ClockCycles(dut.clk, 3)
     dut.rst_n.value = 1
@@ -39,7 +39,7 @@ async def test_adaptive_modem(dut):
             )
 
             await RisingEdge(dut.clk)
-            await Timer(8, units="ns")
+            await Timer(8, unit="ns")
 
             # Check final sample
             if i == 127:
@@ -50,7 +50,7 @@ async def test_adaptive_modem(dut):
         dut.ui_in.value = 0
 
         await ClockCycles(dut.clk, 2)
-        await Timer(8, units="ns")
+        await Timer(8, unit="ns")
 
         mode = (int(dut.uo_out.value) >> 3) & 1
 
@@ -96,7 +96,7 @@ async def test_adaptive_modem(dut):
     dut.ui_in.value = (1 << 4)  # valid=1, data=00
 
     await RisingEdge(dut.clk)
-    await Timer(8, units="ns")
+    await Timer(8, unit="ns")
 
     out = int(dut.uo_out.value)
 

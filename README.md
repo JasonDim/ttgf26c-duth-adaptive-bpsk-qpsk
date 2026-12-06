@@ -4,15 +4,15 @@
 [![Tests](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/test.yaml)
 [![Documentation](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/docs.yaml/badge.svg?branch=main)](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/docs.yaml)
 
-**A digital adaptive modulation ASIC designed for Tiny Tapeout using SystemVerilog and the Sky130 technology.**
+**A digital adaptive modulation ASIC designed for Tiny Tapeout using SystemVerilog and the GlobalFoundries GF180MCU technology (`gf180mcuD`, shuttle TTGF26c).**
 
 **[Explore the physical ASIC layout in the interactive 3D GDS Viewer](https://fanitsob.github.io/adaptive-bpsk-qpsk-tinytapeout/)**
 
 - **Author:** Fani Tsompani
-- **Technology:** Sky130
-- **Design flow:** RTL-to-GDS using OpenLane
+- **Technology:** GF180MCU (`gf180mcuD`, standard cells `gf180mcu_fd_sc_mcu7t5v0`)
+- **Design flow:** RTL-to-GDS using LibreLane (Tiny Tapeout `tt-gds-action@ttgf26c`)
 - **Tiny Tapeout tile:** 1×1
-- **Configured clock frequency:** 50 MHz
+- **Configured clock frequency:** 20 MHz (GF180MCU; reduced from 50 MHz so that timing closes at all process/voltage/temperature corners)
 
 ---
 
@@ -32,7 +32,7 @@ The design combines:
 
 The modulation mode is selected automatically based on an externally supplied bit-error comparison stream.
 
-The design has been functionally verified and processed through a Sky130 RTL-to-GDS flow.
+The design has been functionally verified. It was originally processed through a Sky130 RTL-to-GDS flow and has been migrated to the GF180MCU flow for the TTGF26c shuttle.
 
 ## 2. System Architecture
 
@@ -195,9 +195,9 @@ The RRC regression tests require Icarus Verilog and the Python dependencies list
 
 ## 7. Physical Design and Verification Results
 
-The project uses the Tiny Tapeout digital ASIC flow targeting the Sky130 technology.
+The project uses the Tiny Tapeout digital ASIC flow targeting the GF180MCU technology (TTGF26c). The results below were obtained with the earlier Sky130 flow; the GF180MCU results are reported by the GitHub Actions workflows of this repository.
 
-The following automated checks completed successfully:
+The following automated checks completed successfully (Sky130 flow, before the GF180MCU migration):
 
 | Verification step | Result |
 |---|---|

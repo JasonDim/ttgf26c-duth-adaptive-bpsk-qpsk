@@ -115,8 +115,11 @@ Each pair consists of one I sample and one Q sample.
 The samples are serialized onto a shared 8-bit
 output bus.
 
-At the configured 50 MHz clock, the nominal maximum
-input rate is 6.25 million symbols per second,
+At the configured 20 MHz clock (GF180MCU / TTGF26c;
+reduced from 50 MHz so that timing closes at all
+GF180 corners), the nominal maximum input rate is
+2.5 million symbols per second (one symbol every
+8 clock cycles),
 provided that the source follows the required
 symbol timing.
 

@@ -1,31 +1,26 @@
+![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg)
+
 # Adaptive BPSK/QPSK Modulator with RRC Pulse Shaping
 
-[![GDS](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/gds.yaml/badge.svg?branch=main)](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/gds.yaml)
-[![Tests](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/test.yaml)
-[![Documentation](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/docs.yaml/badge.svg?branch=main)](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions/workflows/docs.yaml)
+Adaptive BPSK/QPSK modulation with error monitoring and dual-channel digital RRC pulse shaping
 
-> ## Original student project: GF180MCU adaptation
-> This project was originally designed and developed by **Fani Tsompani** as part of the Integrated Circuit Design
-> course at Democritus University of Thrace, Greece.
->
-> The original design and intellectual contributions belong to the credited student authors.
->
-> This repository contains the GF180MCU / TTGF26c adaptation, physical implementation and verification of their
-> original design, coordinated by Iason Dimopoulos at the DUTh-FET Lab.
->
-> The original student RTL has been preserved without functional modifications.
->
-> **Original repository: [fanitsob/adaptive-bpsk-qpsk-tinytapeout](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout)** (the students' original academic work). This repository is a
-> maintained GF180 adaptation, not a replacement for it. See [AUTHORS.md](AUTHORS.md) for full attribution.
->
-> GF180 operating frequency: **20 MHz** (1x1 tile) · Verification summary: [verification/](verification/README.md)
+- **Contributors:** Fani Tsompani ([@fanitsob](https://github.com/fanitsob))
+- **Top module:** `tt_um_adaptive_bpsk_qpsk`
+- **Technology:** GF180MCU (`gf180mcuD`)
+- **Shuttle:** Tiny Tapeout TTGF26c
+- **Tiles:** 1x1
+- **Clock:** 20 MHz
+- **Documentation:** [docs/info.md](docs/info.md)
+- **3D viewer:** https://jasondim.github.io/ttgf26c-duth-adaptive-bpsk-qpsk/
+- **GF180 verification:** [verification/](verification/README.md)
+- **Original repository:** [fanitsob/adaptive-bpsk-qpsk-tinytapeout](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout)
 
-> **Specification note:** Operating frequency 20 MHz (reduced from the original 50 MHz so that timing closes at all GF180 corners); maximum input rate 2.5 Msym/s, unchanged in clock cycles.
+*Historical note:* `docs/Adaptive_BPSK_QPSK_Final_Report.pdf` and the "Physical Design and Verification Results" section below describe the original SKY130 implementation. The final GF180MCU results are in [verification/](verification/README.md).
 
+---
 
 **A digital adaptive modulation ASIC designed for Tiny Tapeout using SystemVerilog and the GlobalFoundries GF180MCU technology (`gf180mcuD`, shuttle TTGF26c).**
 
-**[Explore the physical ASIC layout in the interactive 3D GDS Viewer](https://fanitsob.github.io/adaptive-bpsk-qpsk-tinytapeout/)**
 
 - **Author:** Fani Tsompani
 - **Technology:** GF180MCU (`gf180mcuD`, standard cells `gf180mcu_fd_sc_mcu7t5v0`)
@@ -229,7 +224,7 @@ The following automated checks completed successfully (Sky130 flow, before the G
 
 The GitHub Actions workflows provide the corresponding build and verification logs.
 
-[View GitHub Actions](https://github.com/fanitsob/adaptive-bpsk-qpsk-tinytapeout/actions)
+[View GitHub Actions](../../actions)
 
 Successful GDS generation does not imply that the design has already been fabricated.
 
